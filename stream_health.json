@@ -9867,298 +9867,764 @@
     "status": "removed",
     "reason": "three_consecutive_failures"
   },
-  "http://113.64.146.48:1688/hls/4/index.m3u8": {
-    "failures": 1
-  },
-  "http://139.211.217.79:9004/hls/75/index.m3u8": {
-    "failures": 1
-  },
-  "http://170.83.16.50/AeE/index.m3u8": {
-    "failures": 1
-  },
-  "http://170.83.16.50/SONY_CHANNEL/index.m3u8": {
-    "failures": 1
-  },
-  "http://178.134.1.158:8081/TVXXI/index.m3u8": {
-    "failures": 1
-  },
-  "http://186.219.52.187/futura/index.m3u8": {
-    "failures": 1
-  },
-  "http://186.219.52.187/rede_familia/index.m3u8": {
-    "failures": 2
-  },
-  "http://186.219.52.187/rede_vida/index.m3u8": {
-    "failures": 1
-  },
-  "http://45.186.240.164:9000/stream/54/index.m3u8": {
-    "failures": 1
-  },
-  "http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8": {
-    "failures": 2
-  },
-  "http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8": {
-    "failures": 1
-  },
-  "http://catchup.videoline.ru/shanson/index.m3u8": {
-    "failures": 2
-  },
-  "http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8": {
-    "failures": 1
-  },
-  "http://tvoetv.space:8080/tvoetv/index.m3u8": {
-    "failures": 1
-  },
-  "https://183.giatvcdn.com/giatvplayout7/giatv-211227/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8": {
-    "failures": 2
-  },
-  "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8": {
-    "failures": 1
-  },
-  "https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8": {
-    "failures": 2
-  },
-  "http://rtmp.tvpro-online.ru/hls/ch1.m3u8": {
-    "failures": 1
-  },
-  "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8": {
-    "failures": 2
-  },
-  "https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8": {
-    "failures": 1
-  },
-  "https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8": {
-    "failures": 1
-  },
-  "https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://cdnbarinas.tvzamora.com/depelicula/index.m3u8": {
-    "failures": 1
-  },
-  "https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8": {
-    "failures": 1
-  },
-  "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8": {
-    "failures": 1
-  },
-  "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8": {
-    "failures": 1
-  },
-  "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8": {
-    "failures": 1
-  },
-  "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9": {
-    "failures": 1
-  },
-  "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0": {
-    "failures": 1
-  },
   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODEiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M182Xzc1XzEzMzkiLCJ0cyI6MTc5NjkzMjYyODYzM30": {
     "status": "removed",
     "reason": "three_consecutive_failures"
-  },
-  "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5Mjg0MjkzMDB9": {
-    "failures": 1
   },
   "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0": {
     "status": "removed",
     "reason": "three_consecutive_failures"
   },
-  "https://app.tvufop.com.br/hls/tvufop.m3u8": {
-    "failures": 1
-  },
-  "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8": {
-    "failures": 1
-  },
-  "https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8": {
-    "failures": 2
-  },
-  "https://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b086123b70.sdp/mono.m3u8": {
-    "failures": 1
-  },
-  "https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv": {
-    "failures": 2
-  },
-  "https://hls.botflix.tv/bnn/index.m3u8": {
-    "failures": 1
-  },
-  "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8": {
-    "failures": 1
-  },
-  "https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8": {
-    "failures": 1
-  },
-  "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8": {
-    "failures": 1
-  },
-  "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8": {
-    "failures": 1
-  },
-  "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8": {
-    "failures": 1
-  },
-  "https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8": {
-    "failures": 1
-  },
-  "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8": {
-    "failures": 1
-  },
-  "https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5": {
-    "failures": 1
-  },
-  "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8": {
-    "failures": 2
-  },
-  "https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8": {
-    "failures": 2
-  },
-  "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8": {
-    "failures": 1
-  },
   "https://mumbai-edge.smartplaytv.in/Moonbug/index.m3u8": {
     "status": "removed",
     "reason": "three_consecutive_failures"
-  },
-  "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1uswest/master.m3u8": {
-    "failures": 1
-  },
-  "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8": {
-    "failures": 1
-  },
-  "https://live.wjyanghu.com/live/CH1.m3u8": {
-    "failures": 1
-  },
-  "https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://stream.ottlive.co.in/primeasia/index.m3u8": {
-    "failures": 1
-  },
-  "https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8": {
-    "failures": 1
-  },
-  "https://securestream11.champds.com/LIVE/GilletteWYLIVE/GilletteWYLIVE.m3u8": {
-    "failures": 1
-  },
-  "https://securestream11.champds.com/LIVE/FultonCoGALIVE/FultonCoGALIVE.m3u8": {
-    "failures": 1
-  },
-  "https://securestream11.champds.com/LIVE/GilletteWYLIVE2/GilletteWYLIVE2.m3u8": {
-    "failures": 1
-  },
-  "https://securestream11.champds.com/LIVE/GilletteWYLIVE3/GilletteWYLIVE3.m3u8": {
-    "failures": 1
-  },
-  "https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8": {
-    "failures": 2
-  },
-  "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8": {
-    "failures": 1
-  },
-  "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8": {
-    "failures": 1
-  },
-  "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8": {
-    "failures": 1
-  },
-  "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8": {
-    "failures": 1
-  },
-  "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8": {
-    "failures": 1
-  },
-  "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8": {
-    "failures": 1
-  },
-  "https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://streaming.sattvgo.com.br/HBO/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://streaming.sattvgo.com.br/SBT_HD/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8": {
-    "failures": 1
-  },
-  "https://tv-trtworld.medya.trt.com.tr/master.m3u8": {
-    "failures": 1
-  },
-  "https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8": {
-    "failures": 1
-  },
-  "https://streamer1.connectto.com/AMGA_WEB_1202/playlist.m3u8": {
-    "failures": 1
   },
   "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8": {
     "status": "removed",
     "reason": "three_consecutive_failures"
   },
-  "https://tvsen6.aynaott.com/talkSPORT/index.m3u8": {
-    "failures": 1
-  },
   "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8": {
     "status": "removed",
     "reason": "three_consecutive_failures"
-  },
-  "https://tvsen6.aynaott.com/bloombergtv/index.m3u8": {
-    "failures": 1
-  },
-  "https://video.telemotril.com/telemotril-channel-1/index.m3u8": {
-    "failures": 1
-  },
-  "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8": {
-    "failures": 1
   },
   "https://tjktv-live.tjk.org/tjktv.m3u8": {
     "status": "removed",
     "reason": "three_consecutive_failures"
   },
-  "https://webprod.sipse.com.mx:8080/show/tvcun.m3u8": {
+  "http://170.83.16.50/CANCAO_NOVA/index.m3u8": {
     "failures": 1
   },
-  "https://tinyurl.com/COLtcm": {
+  "http://185.19.191.2:8090/PBS/index.m3u8": {
     "failures": 1
   },
-  "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8": {
+  "http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8": {
     "failures": 1
   },
-  "https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8": {
+  "http://185.23.80.23:8080/REN/index.m3u8": {
+    "failures": 1
+  },
+  "http://186.219.52.187/zoomoo/index.m3u8": {
+    "failures": 1
+  },
+  "http://190.93.224.42/AXN/index.m3u8": {
+    "failures": 1
+  },
+  "http://170.83.16.50/RECORD_NEWS/index.m3u8": {
+    "failures": 1
+  },
+  "http://38.250.174.39:8199/play/a01m/index.m3u8": {
+    "failures": 1
+  },
+  "http://181.78.12.119:16123/play/ch54/index.m3u8": {
+    "failures": 1
+  },
+  "http://45.186.254.75:8000/play/a07j/index.m3u8": {
+    "failures": 1
+  },
+  "http://181.78.12.119:16123/play/ch01/index.m3u8": {
+    "failures": 1
+  },
+  "http://181.78.12.119:16123/play/ch53/index.m3u8": {
+    "failures": 1
+  },
+  "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8": {
+    "failures": 1
+  },
+  "http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8": {
+    "status": "removed",
+    "reason": "three_consecutive_failures"
+  },
+  "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8": {
+    "failures": 1
+  },
+  "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8": {
+    "failures": 1
+  },
+  "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8": {
+    "failures": 1
+  },
+  "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8": {
+    "failures": 1
+  },
+  "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8": {
+    "failures": 1
+  },
+  "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8": {
+    "failures": 1
+  },
+  "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8": {
+    "failures": 1
+  },
+  "http://177.234.218.66:8084/play/a01x/index.m3u8": {
+    "failures": 1
+  },
+  "http://89.104.114.24:8080/art/index.m3u8": {
+    "failures": 1
+  },
+  "http://192.168.1.36:8080/canal.m3u8": {
+    "failures": 1
+  },
+  "http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "http://tshift-1.telecoma.tv/sts/index.m3u8": {
+    "failures": 1
+  },
+  "https://5ca3e84a76d30.streamlock.net/gpacifico4/smil:mazatlan.smil/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8": {
+    "status": "removed",
+    "reason": "three_consecutive_failures"
+  },
+  "https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8": {
+    "failures": 1
+  },
+  "https://adultswim-vodlive.cdn.turner.com/live/channel-5/stream.m3u8": {
+    "failures": 1
+  },
+  "https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8": {
+    "failures": 1
+  },
+  "https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8": {
+    "failures": 1
+  },
+  "https://adultswim-vodlive.cdn.turner.com/live/samurai-jack/stream.m3u8": {
+    "failures": 1
+  },
+  "https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8": {
+    "failures": 1
+  },
+  "https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8": {
+    "status": "removed",
+    "reason": "three_consecutive_failures"
+  },
+  "https://adultswim-vodlive.cdn.turner.com/live/DREAM-CORP-LLC/stream.m3u8": {
+    "failures": 1
+  },
+  "https://ca1.buximedia.com/coa/alkalema/index.m3u8": {
+    "failures": 1
+  },
+  "https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://cdn-6.nxplay.com.br/CGTN/index.m3u8": {
+    "failures": 1
+  },
+  "https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8": {
+    "failures": 1
+  },
+  "https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8": {
+    "failures": 1
+  },
+  "https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8": {
+    "failures": 1
+  },
+  "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0": {
+    "failures": 2
+  },
+  "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5Mjg0MjkzMDB9": {
+    "failures": 2
+  },
+  "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9": {
+    "failures": 2
+  },
+  "https://cdnbarinas.tvzamora.com/telemundo/index.m3u8": {
+    "failures": 1
+  },
+  "https://cdnbarinas.tvzamora.com/tooncast/index.m3u8": {
+    "failures": 1
+  },
+  "https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8": {
+    "failures": 1
+  },
+  "https://cloudvideo.servers10.com:8081/8016/index.m3u8": {
+    "failures": 1
+  },
+  "https://cloudvideo.servers10.com:8081/8108/index.m3u8": {
+    "failures": 1
+  },
+  "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://iptv.almahditv.com/almahditv/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://live-anandtv.anandmedia.net/anandtvapp/anandtv/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.antenna-tv.com/anime/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/gollivud-klassika/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8": {
+    "status": "removed",
+    "reason": "three_consecutive_failures"
+  },
+  "https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8": {
+    "status": "removed",
+    "reason": "three_consecutive_failures"
+  },
+  "https://ntd02.akamaized.net/HD-LA/index.m3u8": {
+    "failures": 1
+  },
+  "https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8": {
+    "failures": 1
+  },
+  "https://panel.tvstream.cl:1936/8046/8046/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1uswest/master.m3u8": {
+    "failures": 2
+  },
+  "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8": {
+    "failures": 1
+  },
+  "https://live.wjyanghu.com/live/CH1.m3u8": {
+    "failures": 2
+  },
+  "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8": {
+    "failures": 1
+  },
+  "https://rpn.bozztv.com/gusa/gusa-TVSFlashback/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-mwg/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-camerasmile/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-petparadenetwork/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-celebrityscene/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-chefrock/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-nostalgia/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvscomedy/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tavern/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/ssstv/ssstv1-cdn/smil:ssstv1web.smil/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvsgameshow/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-TVSFamilyChannel/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-TVStalk/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvsmainst/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/wlmb/wlmb/wlmb/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvsvintage/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/radiant/radiant/radiant/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvstn/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvstravel/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvsmystery/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvsturbo/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/ssstv/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvstallyho/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://srt01.logicahost.com.br/kc_eutv/index.m3u8": {
+    "failures": 1
+  },
+  "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110": {
+    "failures": 1
+  },
+  "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/AE_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/BAND_NEWS_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/BAND_SPORTS_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/CANCAO_NOVA_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/EWTN/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/FISH_TV_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/HBO/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/RATIMBUM/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/RECORD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/RECORD_NEWS_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.onnethn.com/TCM_HD/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/SBT_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/TLC_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/TOONCAST/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/TV_CULTURA_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8": {
+    "failures": 2
+  },
+  "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8": {
+    "failures": 1
+  },
+  "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8": {
+    "failures": 1
+  },
+  "https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8": {
+    "failures": 1
+  },
+  "https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8": {
+    "failures": 1
+  },
+  "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8": {
+    "failures": 1
+  },
+  "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8": {
+    "failures": 1
+  },
+  "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8": {
+    "failures": 1
+  },
+  "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8": {
+    "failures": 1
+  },
+  "https://tvsen6.aynaott.com/talkSPORT/index.m3u8": {
+    "failures": 2
+  },
+  "https://video.telemotril.com/telemotril-channel-1/index.m3u8": {
+    "failures": 2
+  },
+  "https://vod.tuva.ru/friday/index.m3u8": {
     "failures": 1
   }
 }
