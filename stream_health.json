@@ -10503,18 +10503,6 @@
     "status": "removed",
     "reason": "three_consecutive_failures"
   },
-  "http://138.121.15.230:9002/USA/index.m3u8": {
-    "failures": 1
-  },
-  "http://138.121.15.230:9002/BABY-TV/index.m3u8": {
-    "failures": 1
-  },
-  "http://170.83.16.50/NHK_WORLD/index.m3u8": {
-    "failures": 1
-  },
-  "http://181.225.190.242:8000/play/a023": {
-    "failures": 1
-  },
   "http://181.78.197.59:8000/play/a07n/index.m3u8": {
     "status": "removed",
     "reason": "three_consecutive_failures"
@@ -10531,88 +10519,13 @@
     "status": "removed",
     "reason": "three_consecutive_failures"
   },
-  "http://186.219.52.187/rede_vida/index.m3u8": {
-    "failures": 1
-  },
-  "http://200.115.120.1:8000/play/ca0101/index.m3u8": {
-    "failures": 1
-  },
-  "http://183.64.181.25:40023/rongchang01.m3u8": {
-    "failures": 1
-  },
-  "http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8": {
-    "failures": 1
-  },
-  "http://170.83.16.50/AeE/index.m3u8": {
-    "failures": 1
-  },
-  "http://181.78.12.119:16123/play/ch01/index.m3u8": {
-    "failures": 1
-  },
-  "http://181.78.12.119:16123/play/ch30": {
-    "failures": 1
-  },
-  "http://181.78.12.119:16123/play/ch47/index.m3u8": {
-    "failures": 1
-  },
-  "http://181.78.12.119:16123/play/ch53/index.m3u8": {
-    "failures": 1
-  },
-  "http://181.78.12.119:16123/play/ch54/index.m3u8": {
-    "failures": 1
-  },
-  "http://181.78.12.119:16123/play/ch55/index.m3u8": {
-    "failures": 1
-  },
-  "http://catchup.videoline.ru/shanson/index.m3u8": {
-    "failures": 1
-  },
-  "http://190.121.140.222:8081/PASIONES/index.m3u8": {
-    "failures": 2
-  },
-  "http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8": {
-    "failures": 1
-  },
   "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8": {
     "status": "removed",
     "reason": "three_consecutive_failures"
   },
-  "https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://31u.duckdns.org/hls/stream.m3u8": {
-    "failures": 1
-  },
-  "https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8": {
-    "failures": 2
-  },
   "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo": {
     "status": "removed",
     "reason": "http_401_403"
-  },
-  "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8": {
-    "failures": 2
-  },
-  "https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8": {
-    "failures": 1
-  },
-  "https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8": {
-    "failures": 1
-  },
-  "http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8": {
-    "failures": 1
   },
   "https://cdnbarinas.tvzamora.com/amc/index.m3u8": {
     "status": "removed",
@@ -10822,39 +10735,9 @@
     "status": "removed",
     "reason": "http_401_403"
   },
-  "https://freem3u.xyz/api/live/play.m3u8?vid=9856": {
-    "failures": 2
-  },
-  "https://freem3u.xyz/api/live/play.m3u8?vid=216": {
-    "failures": 2
-  },
-  "https://eu1.servers10.com:8081/8166/index.m3u8": {
-    "failures": 2
-  },
-  "https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv": {
-    "failures": 1
-  },
   "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8": {
     "status": "removed",
     "reason": "three_consecutive_failures"
-  },
-  "https://livestream.telvue.com/accframingham1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8": {
-    "failures": 2
-  },
-  "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8": {
-    "failures": 1
-  },
-  "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8": {
-    "failures": 1
-  },
-  "https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8": {
-    "failures": 1
-  },
-  "https://mumt05.tangotv.in/87NeALx2THEQ/index.m3u8": {
-    "failures": 1
-  },
-  "https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8": {
-    "failures": 1
   },
   "https://reflect-monroe-public-access.cablecast.tv/live-3/live/stream-1/live.m3u8": {
     "status": "removed",
@@ -10864,84 +10747,323 @@
     "status": "removed",
     "reason": "http_401_403"
   },
-  "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8": {
-    "failures": 1
-  },
-  "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8": {
-    "failures": 1
-  },
   "https://s2.tvdatta.com:3307/hybrid/play.m3u8": {
     "status": "removed",
     "reason": "three_consecutive_failures"
-  },
-  "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8": {
-    "failures": 1
-  },
-  "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594": {
-    "failures": 2
-  },
-  "https://stream.hrbtv.net/yspd/playlist.m3u8": {
-    "failures": 2
-  },
-  "https://stream.berosat.live/hls/der-tv/der-tv.m3u8": {
-    "failures": 2
-  },
-  "https://stream.ottlive.co.in/primeasia/index.m3u8": {
-    "failures": 1
-  },
-  "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110": {
-    "failures": 1
-  },
-  "https://streaming.onnethn.com/CINEMAX/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://streaming.onnethn.com/TELENOVELAS/index.m3u8": {
-    "failures": 1
-  },
-  "https://streaming.onnethn.com/HBO/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://streaming.onnethn.com/GOLDEN_HD/index.m3u8": {
-    "failures": 1
-  },
-  "https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://streaming.onnethn.com/HTV/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8": {
-    "failures": 1
-  },
-  "https://srs.iybtv.cn/video/YBTV11/index.m3u8": {
-    "failures": 1
-  },
-  "https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8": {
-    "failures": 1
-  },
-  "https://tv-trthaber.medya.trt.com.tr/master.m3u8": {
-    "failures": 1
-  },
-  "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8": {
-    "failures": 1
   },
   "https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8": {
     "status": "removed",
     "reason": "three_consecutive_failures"
   },
-  "https://vod.tuva.ru/rusroman/index.m3u8": {
+  "http://138.121.15.230:9002/GOLDEN/index.m3u8": {
+    "failures": 1
+  },
+  "http://186.219.52.187/cnt/index.m3u8": {
+    "failures": 1
+  },
+  "http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8": {
     "failures": 2
   },
-  "https://vod.tuva.ru/kinotv/index.m3u8": {
+  "http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a": {
     "failures": 1
+  },
+  "http://139.211.217.79:9004/hls/75/index.m3u8": {
+    "failures": 1
+  },
+  "http://181.78.12.119:16123/play/ch30": {
+    "failures": 2
+  },
+  "http://181.78.12.119:16123/play/ch47/index.m3u8": {
+    "failures": 2
+  },
+  "http://181.78.12.119:16123/play/ch53/index.m3u8": {
+    "failures": 2
+  },
+  "http://181.78.12.119:16123/play/ch54/index.m3u8": {
+    "failures": 2
+  },
+  "http://181.78.12.119:16123/play/ch55/index.m3u8": {
+    "failures": 2
+  },
+  "http://181.78.61.202:8000/play/a02a": {
+    "failures": 1
+  },
+  "http://46.151.196.223:14244": {
+    "failures": 1
+  },
+  "http://190.121.140.222:8081/PASIONES/index.m3u8": {
+    "status": "removed",
+    "reason": "three_consecutive_failures"
+  },
+  "http://edge02.cdn.omxx.net/live/en/us/unit/nesn/index.m3u8": {
+    "failures": 1
+  },
+  "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8": {
+    "failures": 1
+  },
+  "https://31u.duckdns.org/hls/stream.m3u8": {
+    "failures": 2
+  },
+  "https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8": {
+    "failures": 2
+  },
+  "http://tshift-1.telecoma.tv/sts/index.m3u8": {
+    "failures": 1
+  },
+  "https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA": {
+    "status": "removed",
+    "reason": "http_401_403"
+  },
+  "http://serv25.vintera.tv:8081/test/aris/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8": {
+    "failures": 1
+  },
+  "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8": {
+    "failures": 1
+  },
+  "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://bozztv.com/1gbw5/tintv/tintv/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8": {
+    "failures": 2
+  },
+  "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8": {
+    "failures": 1
+  },
+  "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8": {
+    "failures": 1
+  },
+  "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/index.m3u8": {
+    "failures": 1
+  },
+  "https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8": {
+    "failures": 1
+  },
+  "https://dz59iptwz5rxs.cloudfront.net/live/master.m3u8": {
+    "failures": 1
+  },
+  "https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://freem3u.xyz/api/live/play.m3u8?vid=9856": {
+    "status": "removed",
+    "reason": "three_consecutive_failures"
+  },
+  "https://freem3u.xyz/api/live/play.m3u8?vid=216": {
+    "status": "removed",
+    "reason": "three_consecutive_failures"
+  },
+  "https://hls.botflix.tv/bnn/index.m3u8": {
+    "failures": 1
+  },
+  "https://hls.botflix.tv/kids/index.m3u8": {
+    "failures": 1
+  },
+  "https://hls.botflix.tv/pleasant-programming/index.m3u8": {
+    "failures": 1
+  },
+  "https://hls.botflix.tv/vh010/index.m3u8": {
+    "failures": 1
+  },
+  "https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv": {
+    "failures": 1
+  },
+  "https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/70s/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/80s/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/2000s/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/anime/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/detektivy/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/boevye-iskusstva/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/amoral/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/fentezi/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/epos/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/detskoe/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/dlya-semi/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/gollivud-klassika/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/kitay/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/katastrofy/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/istoriya/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/komedii-boeviki/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/multfilmy/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/mafiya/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/komedii/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/monstry/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/nemeckoe/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/komedii-uzhasov/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/kriminal-film/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/koreyskoe/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/vesterny/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/novinki/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/noir/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/priklyucheniya/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/uzhasy/index.m3u8": {
+    "failures": 1
+  },
+  "https://live.antenna-tv.com/voennye/index.m3u8": {
+    "failures": 1
+  },
+  "https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8": {
+    "failures": 1
+  },
+  "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8": {
+    "failures": 1
+  },
+  "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8": {
+    "failures": 1
+  },
+  "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8": {
+    "failures": 1
+  },
+  "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8": {
+    "failures": 1
+  },
+  "https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8": {
+    "failures": 1
+  },
+  "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8": {
+    "failures": 1
+  },
+  "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8": {
+    "failures": 1
+  },
+  "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8": {
+    "failures": 1
+  },
+  "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8": {
+    "failures": 1
+  },
+  "https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8": {
+    "failures": 1
+  },
+  "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8": {
+    "failures": 1
+  },
+  "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8": {
+    "failures": 2
+  },
+  "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8": {
+    "failures": 1
+  },
+  "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8": {
+    "failures": 1
+  },
+  "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8": {
+    "failures": 1
+  },
+  "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594": {
+    "status": "removed",
+    "reason": "three_consecutive_failures"
+  },
+  "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110": {
+    "failures": 2
+  },
+  "https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8": {
+    "failures": 1
+  },
+  "https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8": {
+    "failures": 1
+  },
+  "https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8": {
+    "failures": 1
+  },
+  "https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8": {
+    "failures": 1
+  },
+  "https://stream2.jlntv.cn/baishan1/sd/live.m3u8": {
+    "failures": 1
+  },
+  "https://stream2.jlntv.cn/jilin1/sd/live.m3u8": {
+    "failures": 1
+  },
+  "https://stream2.jlntv.cn/qg/sd/live.m3u8": {
+    "failures": 1
+  },
+  "https://stream2.jlntv.cn/sytv/sd/live.m3u8": {
+    "failures": 1
+  },
+  "https://v4.proofix.ru/8tv-russia/index.m3u8": {
+    "failures": 1
+  },
+  "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8": {
+    "failures": 2
   },
   "https://vod.tuva.ru/friday/index.m3u8": {
-    "failures": 1
-  },
-  "https://vod.tuva.ru/nst/index.m3u8": {
     "failures": 2
   }
 }
